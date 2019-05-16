@@ -9,7 +9,7 @@ Hippocrates-enabled clinics grant a modular passport to patients or legal guardi
 
 ## Assumptions
 1. Hippocrates-enabled clinics assume that at least clinic staff have access to minimum technology infrastructure, including smartphone or computer with a Web3 provider such as Metamask, an IPFS node to allow the offline interoperability and personnel proactive to be instructed about How to use Hippocrates.
-2. Patients or legal guardians do not have access to a technology infrastructure or internet access.
+2. Patients or legal guardians do not have access to a technology infrastructure or internet access. Hippocrates is designed by core to survive in the most reduced infrastructural environments to provide extremely poor communities with access to the highest standards of health and health care using a p2p foundation and blockchain technology.
 
 ## [Medical Passport Modules](https://github.com/whiteyhat/Hippocrates/wiki/Hippocrates-Passport)
 ### Identity
