@@ -23,5 +23,5 @@ Hippocrates passport grants accurate, up-to-date, and complete information about
 ### [Medical Prescription](https://github.com/whiteyhat/Hippocrates/wiki/Medical-Prescription)
 Hippocrates passport contains a health-care program implemented by a physician or other qualified health care practitioner in the form of detailed instructions that govern the plan of care for an individual patient.
 
-
+## [Deploy Hippocrates in your clinic](https://github.com/whiteyhat/Hippocrates/wiki/Deployment)
 
