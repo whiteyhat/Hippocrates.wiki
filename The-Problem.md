@@ -1,6 +1,4 @@
 ## Introduction
-More than 700 million people, or 11% of the world population, still live in extreme poverty and is struggling to fulfil the most basic needs, like health.
-
 Ensuring healthy lives and promoting wellbeing for all at all ages is important to building prosperous societies. However, despite great strides in improving people's health and wellbeing in recent years, inequalities in healthcare access still persist. More than six million children still die before their fifth birthday each year, and only half of all women in developing regions have access to the health care they need. Epidemics like HIV/AIDS thrive where fear and discrimination limit people’s ability to receive the services they need to live healthy and productive lives.
 
 ## From Paper Records to EHR to Hippocrates
