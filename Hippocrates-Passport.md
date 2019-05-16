@@ -1,4 +1,5 @@
-# Self-Sovereign Identity
+# Identity
+## Self-Sovereign Identity
 Under Hippocrates' self-sovereign identity model, patients and clinic staff who have an identifier (Public key - Private key encryption) present uniqueness claims relating to those identifiers without having to go through an intermediary. Hippocrates allows a system with self-sovereign identity through blockchain technology where no intermediary is needed.
 
 In order for a system like this to be successful, it needs to adhere to a set of guiding principles. Hippocrates self-sovereign identity is based on [Christopher Allen’s The Path to Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html).
