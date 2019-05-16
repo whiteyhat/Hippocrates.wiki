@@ -11,17 +11,17 @@ Different from other Electronic Healthcare Records (EHR), Hippocrates uses a hyb
 
 Hippocrates-enabled clinics grant a modular passport to patients or legal guardians to encompass identity, medical records and prescription in a single unfakable document developed by smart contracts and distributed technology.
 
-## Hippocrates Passport Modules
-### Identity
-Hippocrates passport provides an identity module where patients or legal guardians can have access to a self-sovereign identity built on top of the Ethereum Public Ledger.
-### Medical Records
-Hippocrates passport grants accurate, up-to-date, and complete information about patients or legal guardians at the point of care.
-### Medical Prescription 
-Hippocrates passport contains a health-care program implemented by a physician or other qualified health care practitioner in the form of detailed instructions that govern the plan of care for an individual patient.
-
 ## Assumptions
 1. Hippocrates-enabled clinics assume that at least doctors have access to minimum technology infrastructure, including smartphone or computer with a Web3 provider such as Metamask, an IPFS node to allow the offline interoperability and personnel proactive to be instructed about How to use Hippocrates.
 2. Patients or legal guardians do not have access to a technology infrastructure or internet access.
+
+## Hippocrates Passport Modules
+### [Identity](https://github.com/whiteyhat/Hippocrates/wiki/Identity)
+Hippocrates passport provides an identity module where patients or legal guardians can have access to a self-sovereign identity built on top of the Ethereum Public Ledger.
+### [Medical Record](https://github.com/whiteyhat/Hippocrates/wiki/Medical-Record)
+Hippocrates passport grants accurate, up-to-date, and complete information about patients or legal guardians at the point of care.
+### [Medical Prescription](https://github.com/whiteyhat/Hippocrates/wiki/Medical-Prescription)
+Hippocrates passport contains a health-care program implemented by a physician or other qualified health care practitioner in the form of detailed instructions that govern the plan of care for an individual patient.
 
 
 
