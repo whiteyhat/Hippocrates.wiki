@@ -8,6 +8,12 @@ Examples of the numerous benefits of Hippocrates medical records in healthcare f
 
 * Convenience and Efficiency: Medical and office staff no longer have to waste time sorting through cumbersome paper records. Staff can access electronic health records quickly and efficiently with just a few strokes on a keyboard and with the consent from the patients.
 
+* Secure: The medical record is a module of the patient's passport, which is located in the IPFS distributed network. This network is private and offline with no access or entry point to corrupt the data. The patient's passport is certified in a valid transaction called by smart contracts in the Ethereum Public Ledger.
+
 * Saving Space: Electronic health records eliminate the need to store documents in bulky file cabinets, which frees up more space in the office for medical supplies and equipment and other essentials.
 
-* Simplicity: Hippocrates assumes that patients do not have to be educated to use computers or technology. Paper records are easy for everyone in a medical facility to use and require minimal skill. Electronic medical records systems require a fair amount of user knowledge and aptitude, which can cause hardships for those who weren't trained to use the technology.
+### Patients or legal guardians
+Examples of the numerous benefits of Hippocrates medical records in patients or legal guardians:
+* Simplicity: Hippocrates assumes that patients do not have to be educated to use computers or technology. Patient's medical record lives in the Ethereum blockchain in the format of an immutable data structure. A simple QR code printed is required.
+
+* Data ownership: Medical records require a password to unencrypt and access the data. This password is created when the medical record is generated.
