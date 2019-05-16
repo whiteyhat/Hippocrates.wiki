@@ -1,8 +1,6 @@
 ## Introduction
 Ensuring healthy lives and promoting wellbeing for all at all ages is important to building prosperous societies. However, despite great strides in improving people's health and wellbeing in recent years, inequalities in healthcare access still persist. More than six million children still die before their fifth birthday each year, and only half of all women in developing regions have access to the health care they need. Epidemics like HIV/AIDS thrive where fear and discrimination limit people’s ability to receive the services they need to live healthy and productive lives.
 
-Access to good health and well-being is a human right, and that is why Hippocrates offers a new chance to ensure that everyone can access the highest standards of health and health care—not just the wealthiest. 
-
 ## From Paper Records to EHR to Hippocrates
 Standard paper records can be compromised in two ways: by being misplaced or getting stolen (in the unlikely event of a break-in). On traditional EHRs, on the other hand, are at risk due to the increasing prevalence of cyber attacks. Hippocrates distributed technology to store an immutable version of the latest patient passport in a block of the Ethereum Public Ledger, giving no option to the possibility of compromising the sensitive data without reverting the entire Ethereum blockchain. 
 
