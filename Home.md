@@ -11,13 +11,17 @@ Hippocrates-enabled clinics grant a modular passport to patients or legal guardi
 1. Hippocrates-enabled clinics assume that at least clinic staff have access to minimum technology infrastructure, including smartphone or computer with a Web3 provider such as Metamask, an IPFS node to allow the offline interoperability and personnel proactive to be instructed about How to use Hippocrates.
 2. Patients or legal guardians do not have access to a technology infrastructure or internet access.
 
-## Hippocrates Passport Modules
-### [Identity](https://github.com/whiteyhat/Hippocrates/wiki/Identity)
+## [Medical Passport Modules](https://github.com/whiteyhat/Hippocrates/wiki/Hippocrates-Passport)
+### Identity
 Hippocrates passport provides an identity module where patients or legal guardians can have access to a self-sovereign identity built on top of the Ethereum Public Ledger.
-### [Medical Record](https://github.com/whiteyhat/Hippocrates/wiki/Medical-Record)
+### Medical Record
 Hippocrates passport grants accurate, up-to-date, and complete information about patients or legal guardians at the point of care.
-### [Medical Prescription](https://github.com/whiteyhat/Hippocrates/wiki/Medical-Prescription)
+### Medical Prescription
 Hippocrates passport contains a health-care program implemented by a physician or other qualified health care practitioner in the form of detailed instructions that govern the plan of care for an individual patient.
+### Certification of Authenticity 
+Hippocrates passport produces a blockchain certification of the patient's data that can be proven using the Ethereum Public Ledger through the passport validation guidelines.
+### Qualified health care practitioner signature
+Hippocrates passport includes a signature provided by the qualified health-care practitioner that can be proven using the Ethereum Public Ledger through the passport validation guidelines. 
 
-## [Deploy Hippocrates in your clinic](https://github.com/whiteyhat/Hippocrates/wiki/Deployment)
+## [Deploy Hippocrates in your health-care facility](https://github.com/whiteyhat/Hippocrates/wiki/Deployment)
 
