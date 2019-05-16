@@ -1,2 +1,0 @@
-## Introduction
-Hippocrates provides a safe health-care program implemented by a qualified health care practitioner in the form of instructions to provide a care plan for the patient. Clinic staff are able to safely prescribe into the patient’s passport. This passport can be unencrypted at any of medication/drugs distribution facility, ensure the passport authenticity using the passport validation guidelines and provide the medication in a regulated, safe and easy environment.
