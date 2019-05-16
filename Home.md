@@ -1,5 +1,5 @@
 ## Introduction
-Access to good health and well-being is a human right, and that is why Hippocrates offers a new chance to ensure that everyone can access the highest standards of health and health care—not just the wealthiest. 
+More than 700 million people, or 11% of the world population, still live in extreme poverty and is struggling to fulfil the most basic needs such as education or health like health. Access to good health and well-being is a human right, and that is why Hippocrates offers a new chance to ensure that everyone can access the highest standards of health and health care—not just the wealthiest. 
 
 Hippocrates provides a low cost, distributed technology able to aid in diagnosing patient illnesses based on past history and the patients’ complete health information. Medical records can also be created and updated to provide the last known information to the provider at the point of care. Hippocrates provides a unique certification system to ensure each actual medical record is authentic, immutable and unhackable.
 
