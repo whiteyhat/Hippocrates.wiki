@@ -12,7 +12,7 @@ Different from other Electronic Healthcare Records (EHR), Hippocrates uses a hyb
 Hippocrates-enabled clinics grant a modular passport to patients or legal guardians to encompass identity, medical records and prescription in a single unfakable document developed by smart contracts and distributed technology.
 
 ## Assumptions
-1. Hippocrates-enabled clinics assume that at least doctors have access to minimum technology infrastructure, including smartphone or computer with a Web3 provider such as Metamask, an IPFS node to allow the offline interoperability and personnel proactive to be instructed about How to use Hippocrates.
+1. Hippocrates-enabled clinics assume that at least clinic staff have access to minimum technology infrastructure, including smartphone or computer with a Web3 provider such as Metamask, an IPFS node to allow the offline interoperability and personnel proactive to be instructed about How to use Hippocrates.
 2. Patients or legal guardians do not have access to a technology infrastructure or internet access.
 
 ## Hippocrates Passport Modules
