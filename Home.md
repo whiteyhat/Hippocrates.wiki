@@ -3,7 +3,7 @@ Access to good health and well-being is a human right, and that is why Hippocrat
 
 Hippocrates provides a low cost, distributed technology able to aid in diagnosing patient illnesses based on past history and the patients’ complete health information. Medical records can also be created and updated to provide the last known information to the provider at the point of care. Hippocrates provides a unique certification system to ensure each actual medical record is authentic, immutable and unhackable.
 
-Different from other Electronic Healthcare Records (EHR), Hippocrates uses a hybrid mechanism to be able to work in communities with low technology or internet access. A typical patient’s medical record usually encompasses hundreds of pages and might even run into the thousands in the most extreme cases. On the other hand, using Hippocrates solutions saves paper and resources.
+Different from other Electronic Healthcare Records (EHR), Hippocrates uses a hybrid mechanism to be able to work in communities with low technology or internet access. A typical patient’s medical record usually encompasses hundreds of pages and might even run into the thousands in the most extreme cases.
 
 Hippocrates-enabled clinics grant a modular passport to patients or legal guardians to encompass identity, medical records and prescription in a single unfakable document developed by smart contracts and distributed technology.
 
