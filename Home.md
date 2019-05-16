@@ -5,7 +5,7 @@ Hippocrates provides a low cost, distributed technology able to aid in diagnosin
 
 Different from other Electronic Healthcare Records (EHR), Hippocrates uses a hybrid mechanism to be able to work in communities with low technology or internet access. A typical patient’s medical record usually encompasses hundreds of pages and might even run into the thousands in the most extreme cases.
 
-Health-care facilities using Hippocrates grant a modular passport to patients or legal guardians to encompass identity, medical records and prescription in a single unfakable document developed by smart contracts and distributed technology.
+Health-care facilities using Hippocrates are able to generate a modular passport to patients or legal guardians to encompass identity, medical records and prescription in a single unfakable document developed by smart contracts and distributed technology.
 
 ## Assumptions
 1. Hippocrates-enabled clinics assume that at least clinic staff have access to minimum technology infrastructure, including smartphone or computer with a Web3 provider such as Metamask, an IPFS node to allow the offline interoperability and personnel proactive to be instructed about How to use Hippocrates.
