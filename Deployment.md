@@ -41,7 +41,7 @@ With this, you should be able to run IPFS!
 
 `ipfs init`
 `ipfs daemon`
-There should be a few errors every time you run it, but hey, it actually works!
+
 ### Raspberry Pi zero
 ## Set up the private-offline network
 
