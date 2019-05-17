@@ -70,8 +70,11 @@ This does not mean that patients are required to have internet access or technol
 2. Deployment for an health-care facility without internet access. This deployment is focused on clinics that have no internet access. It is a more complex deployment and it is highly experimental. It is assumed that the facility has no internet access and their staff have smartphones.
 
 ## Health-care facilities with internet access
-Create an account to a Host Provider, on this example I will guide you as if your Host Provider would be Digital Ocean.
+- ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) **STABLE**
 
+***
+## Host Provider
+Create an account to a Host Provider, on this example I will guide you as if your Host Provider would be[Digital Ocean](https://www.digitalocean.com/).
 
 ### Create Droplet
 Login to your Digital Ocean account and create a new droplet (server). We’ll be going to with One-click apps. Select NodeJS as shown below:
