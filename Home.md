@@ -20,7 +20,7 @@ Hippocrates passport grants accurate, up-to-date, and complete information about
 Hippocrates passport contains a health-care program implemented by a physician or other qualified health care practitioner in the form of detailed instructions that govern the plan of care for an individual patient.
 ### Certification of Authenticity 
 Hippocrates passport produces a blockchain certification of the patient's data that can be proven using the Ethereum Public Ledger through the passport validation guidelines.
-### Qualified health care practitioner signature
+### Qualified health-care practitioner signature
 Hippocrates passport includes a signature provided by the qualified health-care practitioner that can be proven using the Ethereum Public Ledger through the passport validation guidelines. 
 
 ## [Deploy Hippocrates in your health-care facility](https://github.com/whiteyhat/Hippocrates/wiki/Deployment)
