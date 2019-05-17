@@ -11,7 +11,7 @@ A doctor’s penmanship is often tough to read and decipher, and very easy to mi
 ## Insight of a specific case
 ###### Holiday camps for disabled people of all ages in Chabrouh, Lebanon
 
-The Lebanese Association of the Order of Malta (LAKM) is the primary health provider via 4 mobile clinics for more than 200,000 individuals, including up to 40,000 in Akkar.
+[The Lebanese Association of the Order of Malta (LAKM)](http://orderofmaltalebanon.org/) is the primary health provider via 4 mobile clinics for more than 200,000 individuals, including up to 40,000 in Akkar.
 The large majority of users (95%) are Syrian refugees, a disadvantaged and vulnerable group with highly complex medical and psychological needs - but have limited medical documentation.
 This makes it challenging for camp volunteers to provide the best possible care.
 The service faces several operational challenges:
