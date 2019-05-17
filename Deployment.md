@@ -5,42 +5,20 @@
 There are 3 required applications to download in the device:
 * [Firefox](https://play.google.com/store/apps/details?id=org.mozilla.firefox)
 * [IPFS Companion](https://addons.mozilla.org/es/firefox/addon/ipfs-companion/)
-* [Termux](https://play.google.com/store/apps/details?id=com.termux)
+* [IPFS](https://play.google.com/store/apps/details?id=threads.server)
 
+Once these apps are installed in your Android device, go to the IPFS app and run the daemon:
+![photo_2019-05-17_12-15-35](https://user-images.githubusercontent.com/31220861/57924631-851d4f80-789d-11e9-97a8-f9eb7c450cd8.jpg)
 
-Once these apps are installed in your Android device, it is time to install Go and compile IPFS-Update. 
+Then, open the Firefox explorer and click on the settings tab, you will see a list of settings. Next click on `IPFS Companion`. 
+![photo_2019-05-17_12-15-38](https://user-images.githubusercontent.com/31220861/57924784-fc52e380-789d-11e9-80c8-5652ff588c55.jpg)
+This add-on enables everyone to access IPFS resources from locally running an IPFS node. Once the IPFS Companion is opened, you will see data from your IPFS local node, such as the address, version number or number of peers. Now click on `Open Web UI`.
 
-First, you want to update Termux to its latest version. Not necessary, but why not?
+![photo_2019-05-17_12-15-41](https://user-images.githubusercontent.com/31220861/57924787-fd841080-789d-11e9-9301-f0a70344ed84.jpg)
 
-`apt update  `
-`apt full-upgrade -y --auto-remove  `
-Then, you need to install the necessary programs via APT.
+This will bring us to a website pointing to our local IPFS node management web view. If you make it to this step you have successfully configured your IPFS node.
+![photo_2019-05-17_12-15-45](https://user-images.githubusercontent.com/31220861/57924789-ffe66a80-789d-11e9-9243-673bce96927d.jpg)
 
-`apt install -y golang git wget  `
-Now let's compile IPFS-Update.
-
-`go get -u -v -fix github.com/ipfs/ipfs-update  `
-Then, you want to add go/bin to your profile.
-
-`nano .profile  `
-The line you are going to add is the following :
-
-`export PATH="$PATH:$HOME/go/bin"  `
-To quit nano, `Volume Down` is your `CTRL`. So, press `Volume Down + X`.
-
-To apply the changes to your .profile, use the following command :
-
-`source .profile  `
-Now, `ipfs-update` is a command that you should be able to run! However, right now, the IPFS devs don't want to distribute Android binaries so you'll have to download the Linux arm binary and put it in your go/bin.
-
-`wget https://dist.ipfs.io/go-ipfs/v0.4.15/go-ipfs_v0.4.15_linux-arm.tar.gz  `
-`tar -zxf go-ipfs_v0.4.15_linux-arm.tar.gz`
-`mv go-ipfs/ipfs go/bin`
-`rm -rf go-ipfs go-ipfs_v0.4.15_linux-arm.tar.gz`
-With this, you should be able to run IPFS!
-
-`ipfs init`
-`ipfs daemon`
 
 ### Raspberry Pi zero
 ## Set up the private-offline network
@@ -52,7 +30,7 @@ With this, you should be able to run IPFS!
 ## Client
 
 ### Mobile 
-As described in the assumptions sections, Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a smartphone. Hence, Hippocrates can be accessed through mobile clients such as [HTC Exodus](https://www.htcexodus.com) or [Opera Browser](https://www.opera.com/crypto). 
+As described in the assumptions sections, Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a smartphone. Hence, Hippocrates can be accessed through mobile clients such as [HTC Exodus](https://www.htcexodus.com) or a simple web browser app [Coinbase Wallet Browser](https://wallet.coinbase.com/). 
 
 Mobile clients that support [Web3](https://blockchainhub.net/web3-decentralized-web/) are required to provide secure and frictionless authentication for qualified healthcare practitioners based on self-sovereign identity. 
 
