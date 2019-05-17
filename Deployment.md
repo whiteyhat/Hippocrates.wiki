@@ -66,6 +66,10 @@ Install the repository from the GitHub repository:
 Add it to your IPFS node:
 `ipfs add -r Hippocrates`
 
+This returns the hashes of each document. The latest hash is the file hash of the content. Remember that your content is accessible at `http://<your_ip_address>:8080/ipfs/<content_hash>`.
+
+
+
 Now we have the repository available in our IPFS node to broadcast to the rest of the network. There are 2 ways to do it, with internet access or without it.
 
 ## At least 1 Node has internet access
@@ -87,33 +91,32 @@ Now, on the client, the p2p HTTP proxy needs to be enabled in the config:
 
 ### On the "server" node:
 
-First, start your application and have it listen for TCP connections on port `8080`.
+First, start your application and have it listen for TCP connections on port `3333`.
 
 Then, configure the p2p listener by running:
 
-`> ipfs p2p listen --allow-custom-protocol /http /ip4/127.0.0.1/tcp/8080`
+`> ipfs p2p listen --allow-custom-protocol /http /ip4/127.0.0.1/tcp/3333`
 
-This will configure IPFS to forward all incoming HTTP (via URL:`/http`) streams to `127.0.0.1:8080` (opening a new connection to `127.0.0.1:$8080` per incoming stream).
+This will configure IPFS to forward all incoming HTTP (via URL:`/http`) streams to `127.0.0.1:3333` (opening a new connection to `127.0.0.1:$3333` per incoming stream).
 
 ### On the "client" node:
 
-Next, have your application make a HTTP request to `127.0.0.1:8080/p2p/$SERVER_ID/http/$FORWARDED_PATH`. This connection will be forwarded to the service running on `127.0.0.1:8080` on the remote machine (which needs to be an HTTP server!) with path `$FORWARDED_PATH`. 
+Next, have your application make a HTTP request to `127.0.0.1:3333/p2p/$SERVER_ID/http/$FORWARDED_PATH`. This connection will be forwarded to the service running on `127.0.0.1:3333` on the remote machine (which needs to be an HTTP server!) with path `$FORWARDED_PATH`. 
 
 ### Example
 #### On "server" node:
 
-`> echo -e "HTTP/1.1 200\nContent-length: 11\n\nHippocrates is here to save lives!!" | nc -l -p 8080`
+`> echo -e "HTTP/1.1 200\nContent-length: 11\n\nHippocrates is here to save lives!!" | nc -l -p 3333`
 
 #### On "client" node:
 
 `> curl http://localhost:8080/p2p/$SERVER_ID/http/`
 You should now see the resulting HTTP response: Hippocrates is here to save lives!!
 
-
+Now, you are ready to start using Hippocrates. Go to `http://127.0.0.1:8080/ipfs/$HASH_OF_INDEX.HTML` It is time to access the platform and log yourself in to become the admin user.  
 
 # Access 
-## Client
-
+## Web3 Requirement
 ### Mobile 
 As described in the assumptions sections, Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a smartphone. Hence, Hippocrates can be accessed through mobile clients such as [HTC Exodus](https://www.htcexodus.com) or a simple web browser app [Coinbase Wallet Browser](https://wallet.coinbase.com/). 
 
@@ -121,6 +124,8 @@ Mobile clients that support [Web3](https://blockchainhub.net/web3-decentralized-
 
 ### Computer / Laptop 
 As described in the assumptions sections, Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a computer. Hence, Hippocrates can be accessed through a web browser client such as [Brave](https://brave.com/) or [Mozilla Firefox](https://www.mozilla.org/). It is important to have the [MetaMask](https://metamask.io/) extension installed in the web browser.
+
+## Login
 
 
 
