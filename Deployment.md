@@ -1,5 +1,37 @@
+# Deployment private-offline network
+- ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **It is required to have an IPFS node running**
 
-# IPFS Node
+***
+
+This allows IPFS nodes to only connect to other peers who have a shared secret key. We need to generate a pre-shared-key using [ipfs-swam-key-gen](https://github.com/Kubuxu/go-ipfs-swarm-key-gen):
+
+`go get github.com/Kubuxu/go-ipfs-swarm-key-gen/ipfs-swarm-key-gen`
+`ipfs-swarm-key-gen > ~/.ipfs/swarm.key`
+
+To join the private-offline network you need to get the key file from the nodes you want them in the network and save it to `~/.ipfs/swarm.key`.
+
+Now it is time to set up your private bootstrap nodes.vFirst, to prevent your node from even trying to connect to the default bootstrap nodes, run:
+`ipfs bootstrap rm --all`
+Then add your own bootstrap peers with:
+`ipfs bootstrap add <multiaddr>`
+
+**For example:**
+`ipfs bootstrap add /ip4/104.236.76.40/tcp/4001/ipfs/QmSoLV4Bbm51jM9C4gDYZQ9Cy3U6aXMJDAbzgu2fzaDs64`
+
+> What is a bootstrap node?
+
+Bootstrap nodes are no different from all other nodes in the network apart from the function they serve data.
+
+**Optional**
+To be extra cautious, You can also set the `LIBP2P_FORCE_PNET` environment variable to 1 to force the usage of private networks. If no private network is configured, the daemon will fail to start.
+
+Nice! We have our private-offline network ready to go.
+
+> Having some issues to understand this?
+
+Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a-private-ipfs-network-on-ubuntu-in-5-steps-5aad95f7261b) to deploy a private network easily.
+
+# Deployment of IPFS Node
 ## Required Hardware
 
 ### Computer / Laptop
@@ -41,31 +73,52 @@ This will bring us to a website pointing to our local IPFS node management web v
 ![photo_2019-05-17_12-15-45](https://user-images.githubusercontent.com/31220861/57924789-ffe66a80-789d-11e9-9243-673bce96927d.jpg)
 
 
-### Raspberry Pi zero
-# Set up the private-offline network
-This allows IPFS nodes to only connect to other peers who have a shared secret key. We need togGenerate a pre-shared-key using [ipfs-swam-key-gen](https://github.com/Kubuxu/go-ipfs-swarm-key-gen):
+# Deployment of Hippocrates
+Install the repository from the GitHub repository:
+`sudo git clone https://github.com/whiteyhat/Hippocrates`
+Add it to your IPFS node:
+`ipfs add -r Hippocrates`
 
-`go get github.com/Kubuxu/go-ipfs-swarm-key-gen/ipfs-swarm-key-gen`
-`ipfs-swarm-key-gen > ~/.ipfs/swarm.key`
+Now we have the repository available in our IPFS node to broadcast to the rest of the network. There are 2 ways to do it, with internet access or without it.
 
-To join the private-offline network you need to get the key file from the nodes you want them in the network and save it to `~/.ipfs/swarm.key`.
+## 1 Node has internet access
+If 1 node has internet access speeds up the deployment. Download the required dependencies `npm i`. Install a package manager to deploy Hippocrates by typing `sudo npm install pm2 -g`. Then deploy the node in your server typing `pm2 start Hippocrates/server.js`
+## Nodes do not have internet access
+If there is no internet access, the process is slightly longer. Hippocrates architecture is divided into a frontend and backend application. The frontend is located at `Hippocrates/public` while the backend is located dynamically in `Hippocrates/*` with the start endpoint in `Hippocrates/server.js`
 
-Now it is time to set up your private bootstrap nodes.vFirst, to prevent your node from even trying to connect to the default bootstrap nodes, run:
-`ipfs bootstrap rm --all`
-Then add your own bootstrap peers with:
-`ipfs bootstrap add <multiaddr>`
+You are required to configure your IPFS node to serve p2p HTTP proxy as a backend. The p2p command needs to be enabled in the in config:
+`> ipfs config --json Experimental.Libp2pStreamMounting true`
 
-**For example:**
-`ipfs bootstrap add /ip4/104.236.76.40/tcp/4001/ipfs/QmSoLV4Bbm51jM9C4gDYZQ9Cy3U6aXMJDAbzgu2fzaDs64`
-
-> What is a bootstrap node?
-Bootstrap nodes are no different from all other nodes in the network apart from the function they serve data.
+Now, on the client, the p2p HTTP proxy needs to be enabled in the config:
+`> ipfs config --json Experimental.P2pHttpProxy true`
 
 
-**Optional**
-To be extra cautious, You can also set the `LIBP2P_FORCE_PNET` environment variable to 1 to force the usage of private networks. If no private network is configured, the daemon will fail to start.
+> Remember our architecture:
+1 "server" node with peer ID `$SERVER_ID` and 1 "client" node.
 
-Nice! We have our private-offline network ready to go.
+### On the "server" node:
+
+First, start your application and have it listen for TCP connections on port `8080`.
+
+Then, configure the p2p listener by running:
+
+`> ipfs p2p listen --allow-custom-protocol /http /ip4/127.0.0.1/tcp/8080`
+
+This will configure IPFS to forward all incoming HTTP (via URL:`/http`) streams to `127.0.0.1:8080` (opening a new connection to `127.0.0.1:$8080` per incoming stream).
+
+### On the "client" node:
+
+Next, have your application make a HTTP request to `127.0.0.1:8080/p2p/$SERVER_ID/http/$FORWARDED_PATH`. This connection will be forwarded to the service running on `127.0.0.1:8080` on the remote machine (which needs to be an HTTP server!) with path `$FORWARDED_PATH`. 
+
+### Example
+#### On "server" node:
+`> echo -e "HTTP/1.1 200\nContent-length: 11\n\nHippocrates is here to save lives!" | nc -l -p 8080`
+
+#### On "client" node:
+`> curl http://localhost:8080/p2p/$SERVER_ID/http/`
+You should now see the resulting HTTP response: Hippocrates is here to save lives!!
+
+
 
 # Access 
 ## Client
