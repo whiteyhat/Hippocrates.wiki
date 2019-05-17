@@ -4,6 +4,25 @@ Under Hippocrates' self-sovereign identity model, patients and clinic staff who 
 
 In order for a system like this to be successful, it needs to adhere to a set of guiding principles. Hippocrates self-sovereign identity is based on [Christopher Allen’s The Path to Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html).
 
+## Design
+<img width="800" alt="SSI" src="https://user-images.githubusercontent.com/31220861/57960535-37d2c980-7901-11e9-8c0b-6c280c0bfb90.png">
+### Step 1: Generate Nonces (Back-end)
+For each user in the database, generate a big random integer.
+
+### Step 2: User Fetches Their Nonce (Front-end)
+Assuming MetaMask is present and unlocked, Hippocrates gets the current MetaMask account’s public address.
+
+### Step 3: User Signs the Nonce (Front-end)
+Hippocrates prompts MetaMask to show a confirmation popup for signing the message. The nonce will be displayed in this popup so that the user knows she or he isn’t signing some malicious data.
+
+When she or he accepts it, the signature is sent to the back.
+
+### Step 4: Signature Verification (Back-end)
+Having the nonce, the public address, and the signature, the back end can then cryptographically verify that the nonce has been correctly signed by this specific user. If this is the case, then the user has proven ownership of the public address, and we can consider her or him authenticated. A JWT or session identifier can then be returned to the front.
+
+### Step 5: Change the Nonce (Back-end)
+To prevent the user from logging in again with the same signature (in case it gets compromised), we make sure that the next time the same user wants to log in, she or he needs to sign a new nonce. This is achieved by generating another random nonce for this user and persisting it to the database.
+
 ## Clinic Staff
 Clinic staff identity verification is digitally automatized through a Web3 provider such as Metamask to log in the platform. Hippocrates uses an Ethereum wallet address to perform the clinic staff identification. The process is frictionless, using Metamask as a web3 provider clinic staff have private and public keys. The private key is then used to encrypt a secret random number encoded by Hippocrates as a hash. The encrypted hash -- along with other information, such as the hashing algorithm -- is the digital signature.
 
