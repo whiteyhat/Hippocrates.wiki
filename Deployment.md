@@ -46,6 +46,7 @@ Then add your own bootstrap peers with:
 Bootstrap nodes are no different from all other nodes in the network apart from the function they serve data.
 
 **Optional**
+
 To be extra cautious, You can also set the `LIBP2P_FORCE_PNET` environment variable to 1 to force the usage of private networks. If no private network is configured, the daemon will fail to start.
 
 Nice! We have our private-offline network ready to go.
@@ -74,7 +75,7 @@ This does not mean that patients are required to have internet access or technol
 
 ***
 ## Host Provider
-Create an account to a Host Provider, on this example I will guide you as if your Host Provider would be[Digital Ocean](https://www.digitalocean.com/).
+Create an account to a Host Provider, on this example I will guide you as if your Host Provider would be [Digital Ocean](https://www.digitalocean.com/).
 
 ### Create Droplet
 Login to your Digital Ocean account and create a new droplet (server). We’ll be going to with One-click apps. Select NodeJS as shown below:
