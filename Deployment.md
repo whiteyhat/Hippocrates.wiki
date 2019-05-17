@@ -67,10 +67,12 @@ If 1 node has internet access speeds up the deployment. Download the required de
 ## Nodes do not have internet access
 If there is no internet access, the process is slightly longer. Hippocrates architecture is divided into a frontend and backend application. The frontend is located at `Hippocrates/public` while the backend is located dynamically in `Hippocrates/*` with the start endpoint in `Hippocrates/server.js`
 
-You are required to configure your IPFS node to serve p2p HTTP proxy as a backend. The p2p command needs to be enabled in the in config:
+You are required to configure your IPFS node to serve [P2P HTTP Proxy](https://github.com/ipfs/go-ipfs/blob/master/docs/experimental-features.md#p2p-http-proxy) as a backend. The p2p command needs to be enabled in the in config:
+
 `> ipfs config --json Experimental.Libp2pStreamMounting true`
 
 Now, on the client, the p2p HTTP proxy needs to be enabled in the config:
+
 `> ipfs config --json Experimental.P2pHttpProxy true`
 
 
@@ -93,9 +95,11 @@ Next, have your application make a HTTP request to `127.0.0.1:8080/p2p/$SERVER_I
 
 ### Example
 #### On "server" node:
+
 `> echo -e "HTTP/1.1 200\nContent-length: 11\n\nHippocrates is here to save lives!!" | nc -l -p 8080`
 
 #### On "client" node:
+
 `> curl http://localhost:8080/p2p/$SERVER_ID/http/`
 You should now see the resulting HTTP response: Hippocrates is here to save lives!!
 
