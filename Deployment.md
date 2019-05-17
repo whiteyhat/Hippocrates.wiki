@@ -52,7 +52,7 @@ With this, you should be able to run IPFS!
 ## Client
 
 ### Mobile 
-As described in the assumptions sections, Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a smartphone. Hence, Hippocrates can be accessed through mobile clients such as [https://www.htcexodus.com](HTC Exodus) or [Opera Browser](https://www.opera.com/crypto). 
+As described in the assumptions sections, Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a smartphone. Hence, Hippocrates can be accessed through mobile clients such as [HTC Exodus](https://www.htcexodus.com) or [Opera Browser](https://www.opera.com/crypto). 
 
 Mobile clients that support [Web3](https://blockchainhub.net/web3-decentralized-web/) are required to provide secure and frictionless authentication for qualified healthcare practitioners based on self-sovereign identity. 
 
