@@ -61,6 +61,9 @@ Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a
 
 ***
 
+## Health-care facilities have internet access
+
+
 Install the repository from the GitHub repository:
 `sudo git clone https://github.com/whiteyhat/Hippocrates`
 Add it to your IPFS node:
@@ -73,6 +76,10 @@ This returns the hashes of each document. The latest hash is the file hash of th
 Now we have the repository available in our IPFS node to broadcast to the rest of the network. There are 2 ways to do it, with internet access or without it.
 
 ## At least 1 Node has internet access
+- ![#FCE404](https://placehold.it/15/FCE404/000000?text=+) **EXPERIMENTAL**
+
+###
+
 If 1 node has internet access speeds up the deployment. Download the required dependencies `npm i`. Install a package manager to deploy Hippocrates by typing `sudo npm install pm2 -g`. Then deploy the node in your server typing `pm2 start Hippocrates/server.js`
 ## Nodes do not have internet access
 If there is no internet access, the process is slightly longer. Hippocrates architecture is divided into a frontend and backend application. The frontend is located at `Hippocrates/public` while the backend is located dynamically in `Hippocrates/*` with the start endpoint in `Hippocrates/server.js`
