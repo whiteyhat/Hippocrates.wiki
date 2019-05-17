@@ -7,7 +7,8 @@ In order for a system like this to be successful, it needs to adhere to a set of
 ## Design
 <img width="800" alt="SSI" src="https://user-images.githubusercontent.com/31220861/57960535-37d2c980-7901-11e9-8c0b-6c280c0bfb90.png">
 
-### Step 1: Having a User Modele that contains the required fields for a digital signature operation (address, signature and message).
+### Step 1: Consistent User Model
+Having a User Model that contains the required fields for a digital signature operation (address, signature and message).
 
 ### Step 2: Generate Nonces (Back-end)
 For each user in the database, generate a big random integer.
