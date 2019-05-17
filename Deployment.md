@@ -59,6 +59,8 @@ Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a
 - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **It is required to have an IPFS node running**
 - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **It is required to have an IPFS private network operative**
 
+###
+
 Install the repository from the GitHub repository:
 `sudo git clone https://github.com/whiteyhat/Hippocrates`
 Add it to your IPFS node:
