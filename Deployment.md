@@ -1,3 +1,26 @@
+# Deployment of IPFS Node
+## Required Hardware
+### [Android Smartphone](https://github.com/whiteyhat/Hippocrates/wiki/Mobile-IPFS-Node)
+Go to our page in the [wiki](https://github.com/whiteyhat/Hippocrates/wiki/Mobile-IPFS-Node) to read about how to set up an IPFS node in your android smartphone.
+### Computer / Laptop
+[Download IPFS](https://dist.ipfs.io/#go-ipfs)
+After downloading, untar the archive, and move the IPFS binary somewhere in your executables $PATH using the install.sh script:
+```
+$ tar xvfz go-ipfs.tar.gz
+$ cd go-ipfs
+$ ./install.sh
+```
+Test it out:
+`ipfs daemon`
+
+Now, open your browser and go to `http://localhost:5001/webview`
+
+Nice, It works! Now is time to add a browser extension to maximize the usage of the private-offline network. Download the following web browser add-on:
+
+* [IPFS Companion](https://github.com/ipfs-shipyard/ipfs-companion)
+
+Once it is downloaded, you can browse through the Hippocrates private-offline network
+
 # Deployment private-offline network
 - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **It is required to have an IPFS node running**
 
@@ -31,28 +54,6 @@ Nice! We have our private-offline network ready to go.
 
 Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a-private-ipfs-network-on-ubuntu-in-5-steps-5aad95f7261b) to deploy a private network easily.
 
-# Deployment of IPFS Node
-## Required Hardware
-### [Android Smartphone](https://github.com/whiteyhat/Hippocrates/wiki/Mobile-IPFS-Node)
-Go to our page in the [wiki](https://github.com/whiteyhat/Hippocrates/wiki/Mobile-IPFS-Node) to read about how to set up an IPFS node in your android smartphone.
-### Computer / Laptop
-[Download IPFS](https://dist.ipfs.io/#go-ipfs)
-After downloading, untar the archive, and move the IPFS binary somewhere in your executables $PATH using the install.sh script:
-```
-$ tar xvfz go-ipfs.tar.gz
-$ cd go-ipfs
-$ ./install.sh
-```
-Test it out:
-`ipfs daemon`
-
-Now, open your browser and go to `http://localhost:5001/webview`
-
-Nice, It works! Now is time to add a browser extension to maximize the usage of the private-offline network. Download the following web browser add-on:
-
-* [IPFS Companion](https://github.com/ipfs-shipyard/ipfs-companion)
-
-Once it is downloaded, you can browse through the Hippocrates private-offline network
 
 # Deployment of Hippocrates
 Install the repository from the GitHub repository:
