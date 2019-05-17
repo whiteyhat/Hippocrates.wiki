@@ -33,10 +33,11 @@ Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a
 
 # Deployment of IPFS Node
 ## Required Hardware
-
+### [Android Smartphone](https://github.com/whiteyhat/Hippocrates/wiki/Mobile-IPFS-Node)
+Go to our page in the [wiki](https://github.com/whiteyhat/Hippocrates/wiki/Mobile-IPFS-Node) to read about how to set up an IPFS node in your android smartphone.
 ### Computer / Laptop
 [Download IPFS](https://dist.ipfs.io/#go-ipfs)
-After downloading, untar the archive, and move the ipfs binary somewhere in your executables $PATH using the install.sh script:
+After downloading, untar the archive, and move the IPFS binary somewhere in your executables $PATH using the install.sh script:
 ```
 $ tar xvfz go-ipfs.tar.gz
 $ cd go-ipfs
