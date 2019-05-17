@@ -11,6 +11,10 @@ Health-care facilities using Hippocrates are able to generate a modular passport
 1. Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, including smartphone or computer with a Web3 provider such as Metamask, an IPFS node to allow the offline interoperability and proactive personnel to be instructed about how to use Hippocrates.
 2. Patients or legal guardians do not need to be educated to use computers, technology or the internet. Hippocrates is designed by core to survive in the most reduced infrastructural environments to provide extremely poor communities with access to the highest standards of health and health care using a p2p foundation and blockchain technology.
 
+## Architecture
+![code2flow_9oOLPT](https://user-images.githubusercontent.com/31220861/57961196-47eca800-7905-11e9-8059-81d05807cdbf.png)
+
+
 ## [Medical Passport Modules](https://github.com/whiteyhat/Hippocrates/wiki/Hippocrates-Passport)
 ### Identity
 Hippocrates passport provides an identity module where patients or legal guardians can have access to a self-sovereign identity built on top of the Ethereum Public Ledger.
