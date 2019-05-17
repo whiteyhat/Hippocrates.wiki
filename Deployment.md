@@ -338,7 +338,14 @@ Mobile clients that support [Web3](https://blockchainhub.net/web3-decentralized-
 As described in the assumptions sections, Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a computer. Hence, Hippocrates can be accessed through a web browser client such as [Brave](https://brave.com/) or [Mozilla Firefox](https://www.mozilla.org/). It is important to have the [MetaMask](https://metamask.io/) extension installed in the web browser.
 
 ## Login
+The website is deployed you should see something like this:
 
+It is important to unlock the metal mask to allow Hippocrates to recognise your public address. When you click on `login` for the first time. You are creating a new user as an admin.
 
+## User types
 
-## Server
+### Admin
+Admin users are the only user role who can add and delete users. This is designed to serve the health-care facilities interests, so it is a private network of only qualified health-care practitioners with no open access to others outside the facility.  
+
+### Staff
+Staff users are qualified health-care practitioners added to Hippocrates by an admin user. They have access to their profile, the public identities from other staff for the passport validation guidelines and permissions to generate new passports.
