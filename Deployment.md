@@ -61,7 +61,15 @@ Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a
 
 ***
 
-## Health-care facilities have internet access
+## Introduction
+There are 2 types of deployment:
+1. Deployment for an health-care facility with internet access. This deployment is focused on clinics that have a minimum of internet access to have their instance and connect them through the internet. It is assumed that the facility has internet access and their staff have smartphones.
+**IMPORTANT**
+This does not mean that patients are required to have internet access or technological resources.
+
+2. Deployment for an health-care facility without internet access. This deployment is focused on clinics that have no internet access. It is a more complex deployment and it is highly experimental. It is assumed that the facility has no internet access and their staff have smartphones.
+
+## Health-care facilities with internet access
 Create an account to a Host Provider, on this example I will guide you as if your Host Provider would be Digital Ocean.
 
 
@@ -261,7 +269,7 @@ Now you should be able to access the app with your `IP_ADDRESS`. You should get 
 
 
 
-## Health-care facilities do not have internet access
+## Health-care facilities without internet access
 - ![#FCE404](https://placehold.it/15/FCE404/000000?text=+) **EXPERIMENTAL**
 
 ***
