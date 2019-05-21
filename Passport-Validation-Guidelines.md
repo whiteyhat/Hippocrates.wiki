@@ -1,5 +1,6 @@
 ## Validate source authenticity 
 ![Untitled Diagram](https://user-images.githubusercontent.com/31220861/57959801-66e73c00-78fd-11e9-8b68-4feac3d46c2a.png)
+###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/57959801-66e73c00-78fd-11e9-8b68-4feac3d46c2a.png)
 1. The content hash from the Hippocrates passport must be the same as the hash inside the data of the decoded smart contract input identified by the transaction hash. As represented above with a green arrow.
 
 2. The transaction hash must match the transaction hash in the passport. As represented above with a purple arrow.
