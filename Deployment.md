@@ -7,13 +7,21 @@
 <img width="832" alt="Captura de pantalla 2019-05-23 a las 14 20 35" src="https://user-images.githubusercontent.com/31220861/58256976-dfb81f00-7d67-11e9-9ba8-6b0f62bf11fe.png">
 
 ### 3. Deploy using your Injected Web3 Provider (MetaMask)
+
+#### Select Metamask for deployment
+Deploy the smart contract on Mainnet. On this guide we are using rinkeby testnet for testing.
 <img width="658" alt="Captura de pantalla 2019-05-23 a las 14 21 49" src="https://user-images.githubusercontent.com/31220861/58256513-0d509880-7d67-11e9-9603-646ff629cefb.png">
 
+#### Sign the smart contract deployment
+Make sure it is on Mainnet.
 <img width="745" alt="Captura de pantalla 2019-05-23 a las 14 22 47" src="https://user-images.githubusercontent.com/31220861/58256586-2c4f2a80-7d67-11e9-8745-d18a5f58df95.png">
 
 ### 4.  Copy the `CONTRACT_ABI` + `CONTRACT_ADDRESS`
+
+#### Copy the `CONTRACT_ADDRESS`
 <img width="392" alt="Captura de pantalla 2019-05-23 a las 14 23 31" src="https://user-images.githubusercontent.com/31220861/58257025-feb6b100-7d67-11e9-93f2-e9fa743679fb.png">
 
+#### Copy the `CONTRACT_ABI`
 <img width="590" alt="Captura de pantalla 2019-05-23 a las 14 24 13" src="https://user-images.githubusercontent.com/31220861/58257026-feb6b100-7d67-11e9-8430-4ed8fd4141d5.png">
 
 ### 5. Paste the `CONTRACT_ABI` + `CONTRACT_ADDRESS` in Hippocrates
