@@ -1,6 +1,10 @@
 # Deployment of Hippocrates Smart Contract
 ## Remix
-
+### 1. Click on `Deploy Smart Contract`
+### 2. Select the Gist
+### 3. Deploy using your Web3 Provider
+### 4. Copy the `CONTRACT_ABI` + `CONTRACT_ADDRESS`
+### 5. Paste the `CONTRACT_ABI` + `CONTRACT_ADDRESS` in Hippocrates
 
 # Deployment of IPFS Node
 ## Required Hardware
