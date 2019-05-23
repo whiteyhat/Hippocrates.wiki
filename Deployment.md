@@ -1,10 +1,23 @@
 # Deployment of Hippocrates Smart Contract
 ## Remix
 ### 1. Click on `Deploy Smart Contract`
+<img width="1172" alt="Captura de pantalla 2019-05-23 a las 14 01 35" src="https://user-images.githubusercontent.com/31220861/58256910-bd260600-7d67-11e9-9589-f4799b648559.png">
+
 ### 2. Select the Gist
-### 3. Deploy using your Web3 Provider
-### 4. Copy the `CONTRACT_ABI` + `CONTRACT_ADDRESS`
+<img width="832" alt="Captura de pantalla 2019-05-23 a las 14 20 35" src="https://user-images.githubusercontent.com/31220861/58256976-dfb81f00-7d67-11e9-9ba8-6b0f62bf11fe.png">
+
+### 3. Deploy using your Injected Web3 Provider (MetaMask)
+<img width="658" alt="Captura de pantalla 2019-05-23 a las 14 21 49" src="https://user-images.githubusercontent.com/31220861/58256513-0d509880-7d67-11e9-9603-646ff629cefb.png">
+
+<img width="745" alt="Captura de pantalla 2019-05-23 a las 14 22 47" src="https://user-images.githubusercontent.com/31220861/58256586-2c4f2a80-7d67-11e9-8745-d18a5f58df95.png">
+
+### 4.  Copy the `CONTRACT_ABI` + `CONTRACT_ADDRESS`
+<img width="392" alt="Captura de pantalla 2019-05-23 a las 14 23 31" src="https://user-images.githubusercontent.com/31220861/58257025-feb6b100-7d67-11e9-93f2-e9fa743679fb.png">
+
+<img width="590" alt="Captura de pantalla 2019-05-23 a las 14 24 13" src="https://user-images.githubusercontent.com/31220861/58257026-feb6b100-7d67-11e9-8430-4ed8fd4141d5.png">
+
 ### 5. Paste the `CONTRACT_ABI` + `CONTRACT_ADDRESS` in Hippocrates
+![ezgif com-video-to-gif](https://user-images.githubusercontent.com/31220861/58257364-b0ee7880-7d68-11e9-85f2-0ce1289b5323.gif)
 
 # Deployment of IPFS Node
 ## Required Hardware
