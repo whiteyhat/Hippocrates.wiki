@@ -25,7 +25,11 @@ Hippocrates passport includes a signature provided by a qualified practitioner t
 
 
 ## Architecture
+### Flow-chart Diagram
 ![code2flow_9oOLPT](https://user-images.githubusercontent.com/31220861/57961196-47eca800-7905-11e9-8059-81d05807cdbf.png)
+
+### UML Sequence Diagram
+![Untitled Diagram](https://user-images.githubusercontent.com/31220861/58293567-e6718100-7dbd-11e9-8014-c9041dd42ff0.png)
 
 ## [Deploy Hippocrates in your health-care facility](https://github.com/whiteyhat/Hippocrates/wiki/Deployment)
 
