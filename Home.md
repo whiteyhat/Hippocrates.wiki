@@ -26,10 +26,24 @@ Hippocrates passport includes a signature provided by a qualified practitioner t
 
 ## Architecture
 ### Flow-chart Diagram
-![code2flow_9oOLPT](https://user-images.githubusercontent.com/31220861/57961196-47eca800-7905-11e9-8059-81d05807cdbf.png)
+Only qualified health-care practitioners previously registered in Hippocrates are able to log in. This enables a closed network where only professional medical staff are added from inside. When a doctor is issuing a Hippocrates medical passport is required that the patient inputs a  password to encrypt his/her data. 
+
+This creates an interesting behaviour because only qualified health-care practitioners are able to generate passports for patients but only patients are able to unencrypt to access and read their medical health records. This is done to allow patients or legal guardians to be the real owners of their data. However, patients can physically decide to store their private keys to unencrypt their health records at their clinics, becoming the clinics the custodians of their patient's data.
+![Flow-Chart Diagram](https://user-images.githubusercontent.com/31220861/57961196-47eca800-7905-11e9-8059-81d05807cdbf.png)
 
 ### UML Sequence Diagram
-![Untitled Diagram](https://user-images.githubusercontent.com/31220861/58293567-e6718100-7dbd-11e9-8014-c9041dd42ff0.png)
+Hippocrates is divided into 3 different layers:
+
+#### Layer 1 | User Experience (UX) Layer
+This layer is at the application level to create an intuitive user experience from the web browser. This layer is based on simplicity and designed to have full functionalities even on a smartphone device.
+
+#### Layer 2 | Immutability Layer
+This layer is at the protocol-stack level of the IPFS network. It requires to (a) have an IPFS node or (b) IPFS API access (such as [Infura.io](https://infura.io)) to secure the immutability of the data through Kademlia tools, hashing mechanics and data gateways. This layer is in charge to secure the patient's data integrity and provide an offline network.
+
+#### Layer 3 | Certification Layer
+This layer is at the protocol-stack level of the decentralized public ledger of Ethereum. It requires to access an Ethereum synced node accessible through the Layer 1 (UX Layer) via any web3 provided such as [MetaMask](https://metamask.io). This layer is in charge to store the proof of immutability (IPFS hash) from the patient medical passport into a block of the Ethereum blockchain using smart contracts.
+
+![UML Sequence Diagram](https://user-images.githubusercontent.com/31220861/58293567-e6718100-7dbd-11e9-8014-c9041dd42ff0.png)
 
 ## [Deploy Hippocrates in your health-care facility](https://github.com/whiteyhat/Hippocrates/wiki/Deployment)
 
